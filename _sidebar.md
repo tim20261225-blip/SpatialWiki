@@ -1,0 +1,6 @@
+- <span class="side-group-label" data-group="principles">技术原理简介</span>
+  - [1. 3D 视觉技术概述](zh-cn/ToFBasicPrinciple/Overview.md)
+  - [2. 3D 视觉技术的分类](zh-cn/ToFBasicPrinciple/Taxonomy.md)
+  - [3. 光学三角测量法](zh-cn/ToFBasicPrinciple/Triangulation.md)
+  - [4. 飞行时间法（ToF）](zh-cn/ToFBasicPrinciple/TimeOfFlight.md)
+  - [5. 3D 视觉技术特点](zh-cn/ToFBasicPrinciple/Comparison.md)

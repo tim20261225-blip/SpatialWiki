@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 250" width="900" height="250" role="img" aria-label="SpatialSDK 调用时序">
+<defs><linearGradient id="fg" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#222f26"/><stop offset="1" stop-color="#161f18"/></linearGradient></defs>
+<rect width="900" height="250" rx="20" fill="url(#fg)"/>
+<text x="28" y="36" font-family="Inter, Segoe UI, sans-serif" font-size="14" font-weight="700" fill="#e2e8f0">一次完整的取流调用时序</text>
+<text x="28" y="56" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#698a6c">initialize → open → configure → stream → close → shutdown</text>
+<path d="M54 136 H846" stroke="#354439" stroke-width="2"/>
+<path d="M838 131 l9 5 -9 5" fill="none" stroke="#455449" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+<circle cx="54.0" cy="136" r="6" fill="#77be53" stroke="#162219" stroke-width="2"/>
+<text x="54.0" y="118" text-anchor="start" font-family="JetBrains Mono, Consolas, monospace" font-size="9.6" fill="#e2e8f0">spaInitialize</text>
+<text x="54.0" y="162" text-anchor="start" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#7c977f">初始化 SDK</text>
+<circle cx="153.0" cy="136" r="6" fill="#455449" stroke="#162219" stroke-width="2"/>
+<text x="153.0" y="118" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.6" fill="#e2e8f0">spaGetDeviceCount</text>
+<text x="153.0" y="162" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#7c977f">扫描设备</text>
+<circle cx="252.0" cy="136" r="6" fill="#455449" stroke="#162219" stroke-width="2"/>
+<text x="252.0" y="118" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.6" fill="#e2e8f0">spaGetDeviceInfoList</text>
+<text x="252.0" y="162" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#7c977f">读取信息</text>
+<circle cx="351.0" cy="136" r="6" fill="#455449" stroke="#162219" stroke-width="2"/>
+<text x="351.0" y="118" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.6" fill="#e2e8f0">spaOpenDevice</text>
+<text x="351.0" y="162" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#7c977f">打开设备</text>
+<circle cx="450.0" cy="136" r="6" fill="#74cb7b" stroke="#162219" stroke-width="2"/>
+<text x="450.0" y="118" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.6" fill="#e2e8f0">spaStartStream</text>
+<text x="450.0" y="162" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#7c977f">开启数据流</text>
+<circle cx="549.0" cy="136" r="6" fill="#74cb7b" stroke="#162219" stroke-width="2"/>
+<text x="549.0" y="118" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.6" fill="#e2e8f0">spaGetFrameList</text>
+<text x="549.0" y="162" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#7c977f">循环取帧</text>
+<circle cx="648.0" cy="136" r="6" fill="#455449" stroke="#162219" stroke-width="2"/>
+<text x="648.0" y="118" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.6" fill="#e2e8f0">spaStopStream</text>
+<text x="648.0" y="162" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#7c977f">停止数据流</text>
+<circle cx="747.0" cy="136" r="6" fill="#455449" stroke="#162219" stroke-width="2"/>
+<text x="747.0" y="118" text-anchor="middle" font-family="JetBrains Mono, Consolas, monospace" font-size="9.6" fill="#e2e8f0">spaCloseDevice</text>
+<text x="747.0" y="162" text-anchor="middle" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#7c977f">关闭设备</text>
+<circle cx="846.0" cy="136" r="6" fill="#77be53" stroke="#162219" stroke-width="2"/>
+<text x="846.0" y="118" text-anchor="end" font-family="JetBrains Mono, Consolas, monospace" font-size="9.6" fill="#e2e8f0">spaShutdown</text>
+<text x="846.0" y="162" text-anchor="end" font-family="Inter, Segoe UI, sans-serif" font-size="10.5" fill="#7c977f">释放资源</text>
+<rect x="28" y="196" width="844" height="34" rx="10" fill="#222f26" fill-opacity="0.7"/>
+<text x="44" y="218" font-family="JetBrains Mono, Consolas, monospace" font-size="10.5" fill="#7c977f">循环取帧阶段不要重复 open / close；关闭前先停流；spaShutdown 之后仅允许再次 spaInitialize。</text>
+</svg>

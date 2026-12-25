@@ -1,0 +1,74 @@
+/* ==========================================================================
+   Prism token colours — Union Image green palette
+   Scoped to docsify <pre data-lang> blocks; light + dark themes.
+   ========================================================================== */
+
+/* ---- light ---------------------------------------------------------------- */
+.markdown-section pre[data-lang] .token.comment,
+.markdown-section pre[data-lang] .token.prolog,
+.markdown-section pre[data-lang] .token.doctype,
+.markdown-section pre[data-lang] .token.cdata { color: #8a9587; font-style: italic; }
+.markdown-section pre[data-lang] .token.punctuation { color: #5c635b; }
+.markdown-section pre[data-lang] .token.keyword,
+.markdown-section pre[data-lang] .token.atrule,
+.markdown-section pre[data-lang] .token.rule,
+.markdown-section pre[data-lang] .token.important { color: #16752b; font-weight: 600; }
+.markdown-section pre[data-lang] .token.string,
+.markdown-section pre[data-lang] .token.char,
+.markdown-section pre[data-lang] .token.attr-value,
+.markdown-section pre[data-lang] .token.regex { color: #9a5b00; }
+.markdown-section pre[data-lang] .token.number,
+.markdown-section pre[data-lang] .token.boolean { color: #a04a1e; }
+.markdown-section pre[data-lang] .token.function,
+.markdown-section pre[data-lang] .token.function-variable { color: #0e6b5c; }
+.markdown-section pre[data-lang] .token.class-name,
+.markdown-section pre[data-lang] .token.namespace { color: #0e6b5c; font-weight: 600; }
+.markdown-section pre[data-lang] .token.builtin,
+.markdown-section pre[data-lang] .token.macro.property { color: #16752b; }
+.markdown-section pre[data-lang] .token.operator,
+.markdown-section pre[data-lang] .token.entity,
+.markdown-section pre[data-lang] .token.url { color: #5c635b; }
+.markdown-section pre[data-lang] .token.operator.keyword { color: #16752b; font-weight: 600; }
+.markdown-section pre[data-lang] .token.property,
+.markdown-section pre[data-lang] .token.attr-name,
+.markdown-section pre[data-lang] .token.tag { color: #2f7a41; font-weight: 600; }
+.markdown-section pre[data-lang] .token.variable { color: #4d5a4c; }
+.markdown-section pre[data-lang] .token.symbol { color: #7a5a12; }
+.markdown-section pre[data-lang] .token.deleted { color: #c24031; }
+.markdown-section pre[data-lang] .token.inserted { color: #1e9e3b; }
+.markdown-section pre[data-lang] .token.bold { font-weight: 700; }
+.markdown-section pre[data-lang] .token.italic { font-style: italic; }
+
+/* ---- dark ----------------------------------------------------------------- */
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.comment,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.prolog,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.doctype,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.cdata { color: #7d8a7a; font-style: italic; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.punctuation { color: #d8ded5; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.keyword,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.atrule,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.rule { color: #9fd67a; font-weight: 600; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.important { color: #f09a6a; font-weight: 600; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.string,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.char,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.attr-value,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.regex { color: #e3b878; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.number,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.boolean { color: #f0a57a; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.function,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.function-variable { color: #6bd0a8; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.class-name,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.namespace { color: #7bbf51; font-weight: 600; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.builtin,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.macro.property { color: #9fd67a; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.operator,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.entity,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.url { color: #d9a06a; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.operator.keyword { color: #9fd67a; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.property,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.attr-name,
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.tag { color: #a9d98a; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.variable { color: #e5ebe2; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.symbol { color: #e3b878; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.deleted { color: #e37364; }
+html[data-theme="dark"] .markdown-section pre[data-lang] .token.inserted { color: #9fd67a; }
